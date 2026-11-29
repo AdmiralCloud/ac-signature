@@ -32,8 +32,8 @@
     "mocha": "^11.8.0"
   },
   "scripts": {
-    "test": "./node_modules/.bin/mocha --slow 1000 --colors ./test/*.js || :",
-    "test-local": "env TESTMODE=true ./node_modules/.bin/mocha --bail --slow 1000 --colors ./test/*.js || :",
+    "test": "./node_modules/.bin/mocha --slow 1000 --colors ./test/*.js",
+    "test-local": "env TESTMODE=true ./node_modules/.bin/mocha --bail --slow 1000 --colors ./test/*.js",
     "coverage": "./node_modules/c8/bin/c8.js yarn test"
   },
   "engines": {
