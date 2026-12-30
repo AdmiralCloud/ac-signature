@@ -1,3 +1,18 @@
+## [5.0.16](https://github.com/mmpro/ac-signature/compare/v5.0.15..v5.0.16) (2026-12-30 19:47:32)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [402dc1f0ce9edea347fb09e8644c030aad493a9e](https://github.com/mmpro/ac-signature/commit/402dc1f0ce9edea347fb09e8644c030aad493a9e)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
+### Chores
+
+
+* **App:** Removed test exit code fallback | MP | [b22578484d6c51bad4d012c1b3157ea58472aad7](https://github.com/mmpro/ac-signature/commit/b22578484d6c51bad4d012c1b3157ea58472aad7)    
+Removed the || : fallback from the test script so failing tests make yarn test fail.  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [5.0.15](https://github.com/mmpro/ac-signature/compare/v5.0.14..v5.0.15) (2026-11-29 14:17:51)
 
 
