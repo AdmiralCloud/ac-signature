@@ -1,3 +1,12 @@
+## [5.0.17](https://github.com/mmpro/ac-signature/compare/v5.0.16..v5.0.17) (2026-12-31 11:54:36)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [9a3bc2e09f56901eca34b8f9c0e6d41025c2eee3](https://github.com/mmpro/ac-signature/commit/9a3bc2e09f56901eca34b8f9c0e6d41025c2eee3)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
 ## [5.0.16](https://github.com/mmpro/ac-signature/compare/v5.0.15..v5.0.16) (2026-12-30 19:47:32)
 
 
